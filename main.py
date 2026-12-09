@@ -1,13 +1,16 @@
-"""Staring at the Locked Door — one line for make.fun bounty u-quick-wren-74-4139-late-again-the-one-line-excuse-c32f88ef.
+"""Staring at the Locked Door — a late excuse for make.fun.
 
-Standard library only. Fully deterministic: the same bytes on every run.
-Plausible, specific and self-incriminating; no stock traffic/alarm line.
+Standard library only, fully deterministic. Plausible, specific and
+self-incriminating, with no stock traffic or alarm line.
 """
 
 import os
 from pathlib import Path
 
-LINE = "Sorry I'm late — I left early, then spent twenty minutes in the driveway deciding if I'd locked a door I was staring at."
+LINE = (
+    "Sorry I'm late \u2014 I left early, then spent twenty minutes in the "
+    "driveway deciding if I'd locked a door I was staring at."
+)
 MAX_CHARS = 140
 
 
