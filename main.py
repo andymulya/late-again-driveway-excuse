@@ -1,7 +1,7 @@
 """Staring at the Locked Door — a late excuse for make.fun.
 
 Standard library only, fully deterministic. Plausible, specific and
-self-incriminating, with no stock traffic or alarm line.
+self-incriminating, with no stock traffic or alarm-clock line.
 """
 
 import os
